@@ -3,6 +3,6 @@
 
 ## Links and Resources
 
-student society who organise food bank collections: https://www.youtube.com/watch?v=_BO17KqaR2M.  
+* Edinburgh Students' Coalition Against Poverty (ESCAPE) coordinates a monthly collection for the local food bank with the Trussell Trust. See [video](https://www.youtube.com/watch?v=_BO17KqaR2M) 
 
-[Healthy Squirrel cooperative](http://heartysquirreledinburgh.weebly.com/) sells veg bags on campus 
+* [Healthy Squirrel cooperative](http://heartysquirreledinburgh.weebly.com/) sells veg bags on campus 
